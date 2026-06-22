@@ -20,6 +20,7 @@ This project provides a complete sales and customer analytics solution using SQL
 
 ## Project Structure
 
+```text
 end-to-end-sales-customer-analytics-platform
 │
 ├── data
